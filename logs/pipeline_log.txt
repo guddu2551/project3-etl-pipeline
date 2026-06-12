@@ -1,0 +1,1 @@
+run_time=2026-06-12 22:44:36 | rows_extracted=520 | rows_after_clean=470 | rows_loaded=470 | rows_rejected=50 | validation=PASSED | duration_seconds=0.09
